@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 · ServerLedger</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav class="lang"><a href="privacy.html">English</a><span>简体中文</span><a href="privacy.zh-Hant.html">繁體中文</a></nav>
+<h1>隐私政策</h1>
+<p class="meta">ServerLedger · 2026 年 12 月 1 日起生效</p>
+
+<p>ServerLedger 是给手里有多台服务器的人用的账本，管到期日、费用和续费决策。它的设计原则是：账本只属于你。不需要注册账号，开发者也没有存放你数据的服务器。</p>
+
+<h2>你的账本数据</h2>
+<p>你录入的服务器、服务商、账号、价格、IP、备注和设置都保存在你的设备上。如果你为 ServerLedger 打开了 iCloud，这些数据还会通过你自己的 iCloud 私有数据库同步到你的其他设备。这个数据库属于你的 Apple ID，开发者无法读取。Apple 如何处理 iCloud 数据，以 Apple 的隐私政策为准。</p>
+<p>删除 App 会删除本机数据。要删除 iCloud 中的副本，请在 iPhone 上前往「设置 › 你的名字 › iCloud › 管理储存空间」。</p>
+
+<h2>App 会发出的网络请求</h2>
+<ul>
+<li><strong>汇率。</strong>为了把价格折算成你的主币种，App 会从 ExchangeRate-API（open.er-api.com）下载公开汇率。请求里不包含任何账本数据；和所有网络请求一样，对方能看到你的 IP 地址。</li>
+<li><strong>Komari 导入（仅在你使用时）。</strong>App 从你的设备直接连接你填写的 Komari 面板地址。用户名、密码、两步验证码或 API Key 只用于这次连接，不会保存。面板地址会记在本机，下次不用重新输入。这些都不会发给开发者。</li>
+<li><strong>你打开的链接。</strong>测评链接等网页会在 Safari 或 App 内浏览器中打开，适用对应网站的政策。</li>
+</ul>
+
+<h2>匿名使用统计</h2>
+<p>App 使用 TelemetryDeck 统计少量匿名事件，帮助开发者了解哪些功能有人在用。统计的事件只有：第一次存下服务器、达到免费版台数上限、看到升级页面、完成购买、导出分享卡。事件只带简短标签（比如发生在哪个页面），不包含服务器名、IP、价格或账本里的任何内容。</p>
+<p>TelemetryDeck 不保存 IP 地址；它用的设备标识是一个随机值，在离开设备前已做哈希处理。你可以随时在「设置 › 分享使用统计」中关闭。</p>
+
+<h2>购买</h2>
+<p>ServerLedger Pro 通过 App Store 销售，付款由 Apple 处理，开发者看不到你的支付信息。App 使用 RevenueCat 判断 Pro 是否已解锁。RevenueCat 会收到它生成的匿名用户 ID 和你的 App Store 购买记录，不会收到你的姓名或邮箱。</p>
+
+<h2>权限</h2>
+<ul>
+<li><strong>通知</strong>：续费和退款提醒在你的设备上排定，不经过推送服务器。</li>
+<li><strong>面容 ID / 密码</strong>：开启 App 锁后，由 iOS 完成验证，只告诉 App 成功与否。App 拿不到你的面部数据或密码。</li>
+<li><strong>照片（仅添加）</strong>：在你选择保存分享卡时写入图片。App 无法读取你的相册。</li>
+</ul>
+
+<h2>开发者不会做的事</h2>
+<ul>
+<li>没有广告和广告追踪，不出售数据，也不与数据经纪商共享。</li>
+<li>不在其他公司的 App 或网站之间追踪你。</li>
+</ul>
+
+<h2>儿童</h2>
+<p>ServerLedger 不面向 13 岁以下儿童，也不会有意收集他们的信息。</p>
+
+<h2>政策变更</h2>
+<p>本政策如有修改，新版本会发布在本页并更新生效日期；重要变更也会写进 App 的更新说明。</p>
+
+<h2>联系方式</h2>
+<p>有任何问题或请求，请发邮件至 <a href="mailto:974215222@qq.com">974215222@qq.com</a></p>
+
+<footer><a href="index.html">ServerLedger</a> · <a href="terms.zh-Hans.html">使用条款</a></footer>
+</main>
+</body>
+</html>
